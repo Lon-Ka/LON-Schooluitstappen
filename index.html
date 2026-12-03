@@ -12,14 +12,14 @@ input, select, textarea, button { font-family: inherit; }
 
 /* Loading / error screens */
 .splash { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; gap: 16px; padding: 20px; text-align: center; }
-.splash-logo { width: 68px; height: 68px; background: #E1F5EE; border-radius: 18px; display: flex; align-items: center; justify-content: center; font-size: 36px; }
+.splash-logo { width: 68px; height: 68px; background: #E8EEF7; border-radius: 18px; display: flex; align-items: center; justify-content: center; font-size: 36px; }
 .splash h2 { font-size: 20px; font-weight: 700; }
 .splash p  { font-size: 14px; color: #888; max-width: 340px; line-height: 1.6; }
-.spinner { width: 32px; height: 32px; border: 3px solid #E1F5EE; border-top-color: #0F6E56; border-radius: 50%; animation: spin .8s linear infinite; }
+.spinner { width: 32px; height: 32px; border: 3px solid #E8EEF7; border-top-color: #1F4E79; border-radius: 50%; animation: spin .8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .school-picker { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; max-width: 520px; width: 100%; margin-top: 8px; }
 .school-pick-card { background: white; border: 1.5px solid #E5E5DF; border-radius: 13px; padding: 18px 14px; cursor: pointer; text-align: center; transition: all .14s; }
-.school-pick-card:hover { border-color: #0F6E56; background: #F0FDF7; transform: translateY(-2px); }
+.school-pick-card:hover { border-color: #1F4E79; background: #F2F6FB; transform: translateY(-2px); }
 .school-pick-card .spc-icon { font-size: 26px; margin-bottom: 8px; }
 .school-pick-card h3 { font-size: 13px; font-weight: 700; margin-bottom: 3px; }
 .school-pick-card p  { font-size: 11px; color: #aaa; }
@@ -27,10 +27,10 @@ input, select, textarea, button { font-family: inherit; }
 
 /* Nav */
 .nav { display: flex; align-items: center; justify-content: space-between; padding: 11px 24px; background: white; border-bottom: 1px solid #E5E5DF; position: sticky; top: 0; z-index: 100; box-shadow: 0 1px 4px rgba(0,0,0,.05); gap: 10px; flex-wrap: wrap; }
-.nav-brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 15px; color: #0F6E56; }
+.nav-brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 15px; color: #1F4E79; }
 .nav-school { font-size: 12px; color: #888; font-weight: 500; border-left: 1px solid #e0e0d8; padding-left: 10px; }
 .nav-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
-.role-pill { font-size: 12px; background: #E1F5EE; color: #085041; padding: 4px 12px; border-radius: 20px; font-weight: 600; }
+.role-pill { font-size: 12px; background: #E8EEF7; color: #12365A; padding: 4px 12px; border-radius: 20px; font-weight: 600; }
 .user-pill { font-size: 12px; color: #888; }
 
 /* Page */
@@ -40,7 +40,7 @@ input, select, textarea, button { font-family: inherit; }
 .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; font-size: 13px; font-weight: 500; cursor: pointer; border: none; font-family: inherit; transition: filter .1s; white-space: nowrap; }
 .btn:hover:not(:disabled) { filter: brightness(.92); }
 .btn:disabled { opacity: .5; cursor: not-allowed; }
-.btn-primary  { background: #0F6E56; color: white; }
+.btn-primary  { background: #1F4E79; color: white; }
 .btn-approve  { background: #3B6D11; color: white; }
 .btn-reject   { background: white; color: #C0302A; border: 1px solid #C0302A; }
 .btn-ghost    { background: white; color: #555; border: 1px solid #D5D5CC; }
@@ -51,8 +51,8 @@ input, select, textarea, button { font-family: inherit; }
 .btn-refresh  { background: #F0F0E8; color: #555; border: 1px solid #D5D5CC; }
 .btn-sm  { padding: 5px 11px; font-size: 12px; }
 .btn-xs  { padding: 3px 8px; font-size: 11px; }
-.btn-fab { background: #0F6E56; color: white; padding: 10px 20px; border-radius: 24px; font-size: 14px; font-weight: 600; cursor: pointer; border: none; font-family: inherit; box-shadow: 0 2px 10px rgba(15,110,86,.28); display: inline-flex; align-items: center; gap: 7px; }
-.btn-fab:hover { background: #085041; }
+.btn-fab { background: #1F4E79; color: white; padding: 10px 20px; border-radius: 24px; font-size: 14px; font-weight: 600; cursor: pointer; border: none; font-family: inherit; box-shadow: 0 2px 10px rgba(31,78,121,.28); display: inline-flex; align-items: center; gap: 7px; }
+.btn-fab:hover { background: #12365A; }
 
 /* Badge */
 .badge { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
@@ -69,20 +69,20 @@ input, select, textarea, button { font-family: inherit; }
 .card { background: white; border: 1px solid #E5E5DF; border-radius: 13px; padding: 17px 19px; margin-bottom: 14px; }
 .card-danger { border-color: #F5C0C0; }
 .card-title { font-size: 14px; font-weight: 700; margin-bottom: 13px; display: flex; align-items: center; gap: 7px; }
-.sec-title { font-size: 11px; font-weight: 700; color: #0F6E56; text-transform: uppercase; letter-spacing: .07em; margin-bottom: 13px; display: flex; align-items: center; gap: 5px; }
+.sec-title { font-size: 11px; font-weight: 700; color: #1F4E79; text-transform: uppercase; letter-spacing: .07em; margin-bottom: 13px; display: flex; align-items: center; gap: 5px; }
 
 /* Form */
 .field { display: flex; flex-direction: column; gap: 4px; }
 .field label { font-size: 11px; color: #888; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
 .field input, .field select { font-size: 13px; padding: 8px 10px; border: 1px solid #E0E0D8; border-radius: 8px; background: white; color: #1a1a1a; outline: none; transition: border-color .12s; }
-.field input:focus, .field select:focus { border-color: #0F6E56; box-shadow: 0 0 0 3px rgba(15,110,86,.1); }
+.field input:focus, .field select:focus { border-color: #1F4E79; box-shadow: 0 0 0 3px rgba(31,78,121,.1); }
 .row { display: grid; gap: 11px; margin-bottom: 10px; }
 .row-1 { grid-template-columns: 1fr; }
 .row-2 { grid-template-columns: 1fr 1fr; }
 .row-3 { grid-template-columns: 1fr 1fr 1fr; }
 .radio-row { display: flex; gap: 16px; padding-top: 6px; }
 .radio-row label { display: flex; align-items: center; gap: 6px; font-size: 13px; cursor: pointer; font-weight: 400; text-transform: none; letter-spacing: 0; color: #1a1a1a; }
-.radio-row input[type=radio] { accent-color: #0F6E56; width: 14px; height: 14px; }
+.radio-row input[type=radio] { accent-color: #1F4E79; width: 14px; height: 14px; }
 .form-actions { display: flex; gap: 9px; justify-content: flex-end; padding-top: 8px; }
 
 /* Stats */
@@ -94,10 +94,10 @@ input, select, textarea, button { font-family: inherit; }
 /* Filters / trips */
 .filter-row { display: flex; gap: 6px; margin-bottom: 16px; flex-wrap: wrap; }
 .filter-btn { font-size: 12px; padding: 5px 14px; border: 1px solid #E0E0D8; border-radius: 20px; background: white; cursor: pointer; color: #666; font-family: inherit; }
-.filter-btn.active { background: #E1F5EE; border-color: #0F6E56; color: #085041; font-weight: 600; }
+.filter-btn.active { background: #E8EEF7; border-color: #1F4E79; color: #12365A; font-weight: 600; }
 .trip-card { background: white; border: 1px solid #E5E5DF; border-radius: 13px; padding: 13px 16px; margin-bottom: 8px; cursor: pointer; display: flex; align-items: center; gap: 12px; transition: all .12s; }
-.trip-card:hover { border-color: #0F6E56; box-shadow: 0 3px 12px rgba(0,0,0,.06); }
-.trip-icon { width: 44px; height: 44px; border-radius: 10px; background: #E1F5EE; display: flex; align-items: center; justify-content: center; font-size: 21px; flex-shrink: 0; }
+.trip-card:hover { border-color: #1F4E79; box-shadow: 0 3px 12px rgba(0,0,0,.06); }
+.trip-icon { width: 44px; height: 44px; border-radius: 10px; background: #E8EEF7; display: flex; align-items: center; justify-content: center; font-size: 21px; flex-shrink: 0; }
 .trip-info { flex: 1; min-width: 0; }
 .trip-title { font-size: 14px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .trip-sub   { font-size: 12px; color: #888; margin-top: 2px; }
@@ -108,17 +108,17 @@ input, select, textarea, button { font-family: inherit; }
 .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 11px 22px; }
 .dl dt { font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 2px; }
 .dl dd { font-size: 13px; font-weight: 500; }
-.opmerking-box { background: #F8F8F4; border-radius: 8px; padding: 10px 13px; font-size: 13px; margin-top: 13px; border-left: 3px solid #0F6E56; }
+.opmerking-box { background: #F8F8F4; border-radius: 8px; padding: 10px 13px; font-size: 13px; margin-top: 13px; border-left: 3px solid #1F4E79; }
 .opm-lbl { font-size: 10px; color: #999; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 4px; }
 .tl-item { display: flex; gap: 10px; padding-bottom: 10px; }
-.tl-dot  { width: 8px; height: 8px; border-radius: 50%; background: #0F6E56; margin-top: 4px; flex-shrink: 0; }
+.tl-dot  { width: 8px; height: 8px; border-radius: 50%; background: #1F4E79; margin-top: 4px; flex-shrink: 0; }
 .tl-label { font-size: 13px; font-weight: 500; }
 .tl-time  { font-size: 11px; color: #bbb; margin-top: 1px; }
 
 /* Checklist */
 .cl-item { display: flex; align-items: center; gap: 9px; padding: 8px 0; border-bottom: 1px solid #F0F0E8; font-size: 13px; }
 .cl-item:last-of-type { border: none; }
-.cl-item input[type=checkbox] { accent-color: #0F6E56; width: 16px; height: 16px; flex-shrink: 0; cursor: pointer; }
+.cl-item input[type=checkbox] { accent-color: #1F4E79; width: 16px; height: 16px; flex-shrink: 0; cursor: pointer; }
 .cl-item.done { text-decoration: line-through; color: #bbb; }
 .cl-del { background: none; border: none; cursor: pointer; color: #ddd; font-size: 15px; margin-left: auto; flex-shrink: 0; padding: 0 2px; line-height: 1; display: none; }
 .cl-del:hover { color: #C0302A; }
@@ -126,7 +126,7 @@ input, select, textarea, button { font-family: inherit; }
 .cl-add-row { display: none; gap: 7px; margin-top: 8px; padding-top: 8px; border-top: 1px solid #F0F0E8; }
 .cl-edit-mode .cl-add-row { display: flex; }
 .cl-add-row input { flex: 1; font-size: 13px; padding: 7px 10px; border: 1px solid #E0E0D8; border-radius: 8px; outline: none; }
-.cl-add-row input:focus { border-color: #0F6E56; }
+.cl-add-row input:focus { border-color: #1F4E79; }
 .set-cl-item { display: flex; align-items: center; gap: 9px; padding: 8px 0; border-bottom: 1px solid #F0F0E8; font-size: 13px; }
 .set-cl-item:last-of-type { border: none; }
 .set-cl-num { width: 20px; text-align: center; color: #ccc; font-size: 12px; flex-shrink: 0; }
@@ -134,7 +134,7 @@ input, select, textarea, button { font-family: inherit; }
 /* Notices */
 .notice { border-radius: 10px; padding: 10px 14px; font-size: 13px; display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
 .notice-warn { background: #FFF8ED; border: 1px solid #F0C060; color: #7A4800; }
-.notice-ok   { background: #E1F5EE; border: 1px solid #9FE1CB; color: #085041; }
+.notice-ok   { background: #E8EEF7; border: 1px solid #C3D4EC; color: #12365A; }
 .notice-info { background: #EFF6FF; border: 1px solid #BFDBFE; color: #1E40AF; }
 .notice-todo { background: #FFF8ED; border: 1px solid #F0C060; color: #7A4800; }
 .notice-err  { background: #FDEAEA; border: 1px solid #FBBFBF; color: #8A1A1A; }
@@ -142,15 +142,15 @@ input, select, textarea, button { font-family: inherit; }
 .budget-title { font-size: 13px; font-weight: 700; margin-bottom: 12px; }
 .budget-bar-wrap { background: #F0F0E8; border-radius: 6px; height: 8px; overflow: hidden; }
 .budget-bar { height: 8px; border-radius: 6px; }
-.budget-bar-ok   { background: #0F6E56; }
+.budget-bar-ok   { background: #1F4E79; }
 .budget-bar-warn { background: #D97706; }
 .budget-bar-over { background: #C0302A; }
 .ttb-dag       { font-size:10px;font-weight:700;padding:2px 7px;border-radius:10px;background:#EFF6FF;color:#1D4ED8; }
 .ttb-meerdaags { font-size:10px;font-weight:700;padding:2px 7px;border-radius:10px;background:#F5F3FF;color:#6D28D9; }
 .klas-grid { display:flex;flex-wrap:wrap;gap:6px;padding:8px 0; }
 .klas-chip { background:#F3F4F6;border:1.5px solid #D1D5DB;border-radius:8px;padding:5px 12px;font-size:12px;font-weight:500;cursor:pointer;color:#374151;user-select:none;transition:all .12s; }
-.klas-chip:hover { border-color:#0F6E56;background:#F0FDF7; }
-.klas-chip.selected { background:#E1F5EE;border-color:#0F6E56;color:#085041; }
+.klas-chip:hover { border-color:#1F4E79;background:#F2F6FB; }
+.klas-chip.selected { background:#E8EEF7;border-color:#1F4E79;color:#12365A; }
 .sec-label { font-size:11px;font-weight:700;background:#EDE9FE;color:#5B21B6;padding:3px 10px;border-radius:12px;display:inline-block;margin-bottom:10px; }
 .form-warn { background:#FFF8ED;border:1px solid #F0C060;border-radius:8px;padding:8px 12px;font-size:12px;color:#7A4800;margin-top:6px;display:flex;align-items:flex-start;gap:7px;line-height:1.5; }
 .form-err  { background:#FDEAEA;border:1px solid #FBBFBF;border-radius:8px;padding:8px 12px;font-size:12px;color:#8A1A1A;margin-top:6px;display:flex;align-items:flex-start;gap:7px;line-height:1.5; }
@@ -786,10 +786,10 @@ function showVoorstelbrief() {
   const brief =
     '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Voorstelbrief — ' + (t.activiteit||'Uitstap') + '</title>' +
     '<style>body{font-family:Arial,sans-serif;font-size:13pt;line-height:1.7;max-width:700px;margin:40px auto;color:#1a1a1a}' +
-    'h1{font-size:17pt;color:#0F6E56;margin-bottom:2px}' +
+    'h1{font-size:17pt;color:#1F4E79;margin-bottom:2px}' +
     '.sub{font-size:11pt;color:#666;margin-bottom:24px}' +
     'table{width:100%;border-collapse:collapse;margin:16px 0;background:#FAFAF8;border-radius:8px;overflow:hidden}' +
-    '.footer{margin-top:32px;padding-top:14px;border-top:2px solid #0F6E56;font-size:11pt;color:#666}' +
+    '.footer{margin-top:32px;padding-top:14px;border-top:2px solid #1F4E79;font-size:11pt;color:#666}' +
     '.sign{margin-top:36px} @media print{body{margin:20px}}</style></head><body>' +
     '<h1>&#128652; Schooluitstap — Mededeling aan ouders</h1>' +
     '<div class="sub">' + (sc.naam||'') + ' &mdash; ' + (sc.gemeente||'') + '</div>' +
@@ -888,9 +888,9 @@ function render() {
         '&#9881;&#65039; <strong>Lokale modus</strong> — Open via SharePoint voor M365-aanmelding. Nu werkt de app lokaal.'+
       '</div>'+
       '<div style="max-width:520px;width:100%">'+
-        '<div style="font-size:11px;font-weight:700;color:#0F6E56;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;text-align:left">&#9312; Kies school</div>'+
+        '<div style="font-size:11px;font-weight:700;color:#1F4E79;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;text-align:left">&#9312; Kies school</div>'+
         '<div class="school-picker" id="local-sc"></div>'+
-        '<div style="font-size:11px;font-weight:700;color:#0F6E56;text-transform:uppercase;letter-spacing:.08em;margin:16px 0 10px;text-align:left">&#9313; Kies rol</div>'+
+        '<div style="font-size:11px;font-weight:700;color:#1F4E79;text-transform:uppercase;letter-spacing:.08em;margin:16px 0 10px;text-align:left">&#9313; Kies rol</div>'+
         '<div class="school-picker" id="local-role" style="grid-template-columns:repeat(3,1fr)"></div>'+
       '</div>';
     app.innerHTML = '';
@@ -904,7 +904,7 @@ function render() {
       card.innerHTML = '<div class="spc-icon">'+sc.icon+'</div><h3>'+sc.naam+'</h3><p>'+sc.gemeente+'</p>';
       card.addEventListener('click', () => {
         document.querySelectorAll('#local-sc .school-pick-card').forEach(c => c.style.borderColor='#E5E5DF');
-        card.style.borderColor = '#0F6E56';
+        card.style.borderColor = '#1F4E79';
         _localSchool = sc.id;
         // Enable role cards
         document.querySelectorAll('#local-role .school-pick-card').forEach(c => {
@@ -992,7 +992,7 @@ function renderDashboard() {
   const loPct        = Math.min(100, loTot/loLim*100);
   const barCls2      = pct => pct>=100?'budget-bar-over':pct>=80?'budget-bar-warn':'budget-bar-ok';
 
-  html += '<div style="font-size:11px;font-weight:700;color:#0F6E56;text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px">&#128197; Daguitstappen '+bs.huidigJaar+'</div>';
+  html += '<div style="font-size:11px;font-weight:700;color:#1F4E79;text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px">&#128197; Daguitstappen '+bs.huidigJaar+'</div>';
   // Kleuter row
   html += '<div style="margin-bottom:10px">';
   html += '<div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px"><span>&#128036; Kleuters: <strong>'+fmtE(kleuterTot)+'</strong></span><span style="color:#6B7280">max &#8364;55/jaar</span></div>';
@@ -1092,7 +1092,7 @@ function renderCreate() {
     ? Object.values(SCHOOLS).map(sc=>
         '<label style="display:inline-flex;align-items:center;gap:5px;margin:3px 10px 3px 0;cursor:pointer;font-weight:600;font-size:13px">'+
           '<input type="radio" name="schoolFilter" value="'+esc(sc.naam)+'" '+(selSchool===sc.naam?'checked':'')+
-          ' onchange="fu2(\'_schoolFilter\',this.value)" style="accent-color:#0F6E56;width:15px;height:15px">'+
+          ' onchange="fu2(\'_schoolFilter\',this.value)" style="accent-color:#1F4E79;width:15px;height:15px">'+
           sc.icon+' '+esc(sc.naam)+'</label>'
       ).join('')
     : '';
@@ -1101,7 +1101,7 @@ function renderCreate() {
   const klasBoxen = visKlas.map(k=>
     '<label style="display:inline-flex;align-items:center;gap:5px;margin:4px 12px 4px 0;cursor:pointer;font-size:13px;font-weight:600">'+
       '<input type="checkbox" value="'+esc(k)+'" '+(selKlassen.includes(k)?'checked':'')+
-      ' onchange="toggleKlasCheck(this)" style="accent-color:#0F6E56;width:16px;height:16px;cursor:pointer">'+
+      ' onchange="toggleKlasCheck(this)" style="accent-color:#1F4E79;width:16px;height:16px;cursor:pointer">'+
       esc(k)+'</label>'
   ).join('');
 
@@ -1128,7 +1128,7 @@ function renderCreate() {
       (schoolRadios?'<div class="field"><label>School</label><div style="margin-top:6px;padding:8px 10px;background:#F8F8F4;border-radius:8px">'+schoolRadios+'</div></div>':'')+
       '<div class="field"><label>Klassen</label>'+
         '<div style="margin-top:6px;padding:8px 12px;background:#F8F8F4;border-radius:8px;display:flex;flex-wrap:wrap">'+klasBoxen+'</div>'+
-        '<div style="font-size:12px;color:#0F6E56;margin-top:5px;padding:5px 10px;background:#F0FDF7;border-radius:6px;border:1px solid #BBF7D0">'+
+        '<div style="font-size:12px;color:#1F4E79;margin-top:5px;padding:5px 10px;background:#F2F6FB;border-radius:6px;border:1px solid #C3D4EC">'+
           '&#10003; Geselecteerd: <strong><span id="klas-preview">'+(selKlassen.length?selKlassen.join(' &middot; '):'Geen klassen gekozen')+'</span></strong>'+
         '</div>'+
       '</div>'+
@@ -1640,7 +1640,7 @@ function pickLocalSchool(id) {
   // highlight selected school, enable role cards
   document.querySelectorAll('#local-sc .school-pick-card').forEach(el => el.style.borderColor='#E5E5DF');
   const sel = document.querySelector('#local-sc .school-pick-card:nth-child('+(Object.keys(SCHOOLS).indexOf(id)+1)+')');
-  if (sel) sel.style.borderColor = '#0F6E56';
+  if (sel) sel.style.borderColor = '#1F4E79';
   document.querySelectorAll('#local-role .school-pick-card').forEach(el => {
     el.style.opacity = '1'; el.style.cursor = 'pointer';
   });
